@@ -1,0 +1,262 @@
+pcode,district,region,gss_name,renamed
+GH1504,Jomoro Municipal,Western,Jomoro Municipal,False
+GH1503,Ellembelle,Western,Ellembelle,False
+GH1506,Nzema East Municipal,Western,Nzema East Municipal,False
+GH1501,Ahanta West Municipal,Western,Ahanta West Municipal,False
+GH1502,Effia Kwesimintsim Municipal,Western,Effia Kwesimintsim Municipal,False
+GH1508,Sekondi Takoradi Metropolitan,Western,Sekondi Takoradi Metropolitan Area (STMA),True
+GH1509,Shama,Western,Shama,False
+GH1514,Wassa East,Western,Wassa East,False
+GH1505,Mpohor,Western,Mpohor,False
+GH1510,Tarkwa-Nsuaem Municipal,Western,Tarkwa-Nsuaem Municipal,False
+GH1507,Prestea/Huni Valley Municipal,Western,Prestea/Huni Valley Municipal,False
+GH1512,Wassa Amenfi East Municipal,Western,Wassa Amenfi East Municipal,False
+GH1511,Wassa Amenfi Central,Western,Wassa Amenfi Central,False
+GH1513,Wassa Amenfi West Municipal,Western,Wassa Amenfi West Municipal,False
+GH0517,Komenda Edina Eguafo Abirem Municipal,Central,Komenda Edina Eguafo Abirem Municipal,False
+GH0511,Cape Coast Metropolitan,Central,Cape Cape Metropolitan Area (CCMA),True
+GH0501,Abura Asebu Kwamankese,Central,Abura Asebu Kwamankese,False
+GH0518,Mfantsiman Municipal,Central,Mfantsiman Municipal,False
+GH0513,Ekumfi,Central,Ekumfi,False
+GH0516,Gomoa West,Central,Gomoa West,False
+GH0512,Effutu Municipal,Central,Effutu Municipal,False
+GH0514,Gomoa Central,Central,Gomoa Central,False
+GH0515,Gomoa East,Central,Gomoa East,False
+GH0510,Awutu Senya East Municipal,Central,Awutu Senya East Municipal,False
+GH0509,Awutu Senya,Central,Awutu Senya,False
+GH0502,Agona East,Central,Agona East,False
+GH0503,Agona West Municipal,Central,Agona West Municipal,False
+GH0505,Asikuma Odoben Brakwa,Central,Asikuma Odoben Brakwa,False
+GH0504,Ajumako Enyan Essiam,Central,Ajumako Enyan Essiam,False
+GH0508,Assin South,Central,Assin South,False
+GH0520,Twifo Heman Lower Denkyira,Central,Twifo Heman Lower Denkyira,False
+GH0519,Twifo Ati Morkwa,Central,Twifo Ati Morkwa,False
+GH0506,Assin Fosu Municipal,Central,Assin Fosu Municipal,False
+GH0507,Assin North,Central,Assin North,False
+GH0521,Upper Denkyira East Municipal,Central,Upper Denkyira East Municipal,False
+GH0522,Upper Denkyira West,Central,Upper Denkyira West,False
+GH0716,Ga South Municipal,Greater Accra,Ga South Municipal,False
+GH0729,Weija Gbawe Municipal,Greater Accra,Weija Gbawe Municipal,False
+GH0713,Ga Central Municipal,Greater Accra,Ga Central Municipal,False
+GH0702,Ablekuma North Municipal,Greater Accra,Ablekuma North Municipal,False
+GH0703,Ablekuma West Municipal,Greater Accra,Ablekuma West Municipal,False
+GH0701,Ablekuma Central Municipal,Greater Accra,Ablekuma Central Municipal,False
+GH0718,Korle Klottey Municipal,Greater Accra,Korle Klottey Municipal,False
+GH0709,Ayawaso Central Municipal,Greater Accra,Ayawaso Central Municipal,False
+GH0710,Ayawaso East Municipal,Greater Accra,Ayawaso East Municipal,False
+GH0711,Ayawaso North Municipal,Greater Accra,Ayawaso North Municipal,False
+GH0721,La Dade-Kotopon Municipal,Greater Accra,La Dade-Kotopon Municipal,False
+GH0723,Ledzokuku Municipal,Greater Accra,Ledzokuku Municipal,False
+GH0720,Krowor Municipal,Greater Accra,Krowor Municipal,False
+GH0707,Adentan Municipal,Greater Accra,Adentan Municipal,False
+GH0712,Ayawaso West Municipal,Greater Accra,Ayawaso West Municipal,False
+GH0725,Okaikoi North Municipal,Greater Accra,Okaikoi North Municipal,False
+GH0715,Ga North Municipal,Greater Accra,Ga North Municipal,False
+GH0717,Ga West Municipal,Greater Accra,Ga West Municipal,False
+GH0714,Ga East Municipal,Greater Accra,Ga East Municipal,False
+GH0722,La Nkwantanang Madina Municipal,Greater Accra,La Nkwantanang Madina Municipal,False
+GH0719,Kpone Katamanso Municipal,Greater Accra,Kpone Katamanso Municipal,False
+GH0708,Ashaiman Municipal,Greater Accra,Ashaiman Municipal,False
+GH0728,Tema West Municipal,Greater Accra,Tema West Municipal,False
+GH0727,Tema Metropolitan,Greater Accra,Tema Metropolitan Area (TMA),True
+GH0724,Ningo-Prampram,Greater Accra,Ningo-Prampram,False
+GH0726,Shai-Osudoku,Greater Accra,Shai-Osudoku,False
+GH0706,Ada West,Greater Accra,Ada West,False
+GH0705,Ada East,Greater Accra,Ada East,False
+GH1418,South Tongu,Volta,South Tongu,False
+GH1406,Anloga,Volta,Anloga,False
+GH1411,Keta Municipal,Volta,Keta Municipal,False
+GH1413,Ketu South Municipal,Volta,Ketu South Municipal,False
+GH1412,Ketu North Municipal,Volta,Ketu North Municipal,False
+GH1404,Akatsi North,Volta,Akatsi North,False
+GH1405,Akatsi South Municipal,Volta,Akatsi South Municipal,False
+GH1407,Central Tongu,Volta,Central Tongu,False
+GH1416,North Tongu,Volta,North Tongu,False
+GH1409,Ho West,Volta,Ho West,False
+GH1401,Adaklu,Volta,Adaklu,False
+GH1403,Agortime-Ziope,Volta,Agortime-Ziope,False
+GH1408,Ho Municipal,Volta,Ho Municipal,False
+GH1417,South Dayi,Volta,South Dayi,False
+GH1402,Afadzato South,Volta,Afadzato South,False
+GH1415,North Dayi,Volta,North Dayi,False
+GH1414,Kpando Municipal,Volta,Kpando Municipal,False
+GH1410,Hohoe Municipal,Volta,Hohoe Municipal,False
+GH0614,Birim South,Eastern,Birim South,False
+GH0612,Birim Central Municipal,Eastern,Birim Central Municipal,False
+GH0603,Achiase,Eastern,Achiase,False
+GH0607,Asene Manso Akroso,Eastern,Asene Manso Akroso,False
+GH0632,West Akim Municipal,Eastern,West Akim Municipal,False
+GH0631,Upper West Akim,Eastern,Upper West Akim,False
+GH0611,Ayensuano,Eastern,Ayensuano,False
+GH0627,Nsawam Adoagyiri Municipal,Eastern,Nsawam Adoagyiri Municipal,False
+GH0605,Akwapim South Municipal,Eastern,Akwapim South Municipal,False
+GH0604,Akwapim North Municipal,Eastern,Akwapim North Municipal,False
+GH0628,Okere,Eastern,Okere,False
+GH0626,New Juaben South Municipal,Eastern,New Juaben South Municipal,False
+GH0625,New Juaben North Municipal,Eastern,New Juaben North Municipal,False
+GH0629,Suhum Municipal,Eastern,Suhum Municipal,False
+GH0601,Abuakwa North Municipal,Eastern,Abuakwa North Municipal,False
+GH0602,Abuakwa South Municipal,Eastern,Abuakwa South Municipal,False
+GH0615,Denkyembuor,Eastern,Denkyembuor,False
+GH0606,Akyemansa,Eastern,Akyemansa,False
+GH0618,Kwaebibirem Municipal,Eastern,Kwaebibirem Municipal,False
+GH0613,Birim North,Eastern,Birim North,False
+GH0610,Atiwa West,Eastern,Atiwa West,False
+GH0609,Atiwa East,Eastern,Atiwa East,False
+GH0617,Fanteakwa South,Eastern,Fanteakwa South,False
+GH0633,Yilo Krobo Municipal,Eastern,Yilo Krobo Municipal,False
+GH0624,Lower Manya Krobo Municipal,Eastern,Lower Manya Krobo Municipal,False
+GH0608,Asuogyaman,Eastern,Asuogyaman,False
+GH0630,Upper Manya Krobo,Eastern,Upper Manya Krobo,False
+GH0616,Fanteakwa North,Eastern,Fanteakwa North,False
+GH0622,Kwahu South Municipal,Eastern,Kwahu South Municipal,False
+GH0623,Kwahu West Municipal,Eastern,Kwahu West Municipal,False
+GH0621,Kwahu East,Eastern,Kwahu East,False
+GH0620,Kwahu Afram Plains South,Eastern,Kwahu Afram Plains South,False
+GH0619,Kwahu Afram Plains North,Eastern,Kwahu Afram Plains North,False
+GH0211,Amansie South,Ashanti,Amansie South,False
+GH0210,Amansie Central,Ashanti,Amansie Central,False
+GH0201,Akrofuom,Ashanti,Akrofuom,False
+GH0204,Adansi South,Ashanti,Adansi South,False
+GH0202,Adansi Asokwa,Ashanti,Adansi Asokwa,False
+GH0232,Obuasi East Municipal,Ashanti,Obuasi East,True
+GH0233,Obuasi Municipal,Ashanti,Obuasi Municipal,False
+GH0203,Adansi North,Ashanti,Adansi North,False
+GH0222,Bekwai Municipal,Ashanti,Bekwai Municipal,False
+GH0212,Amansie West,Ashanti,Amansie West,False
+GH0218,Atwima Kwanwoma,Ashanti,Atwima Kwanwoma,False
+GH0224,Bosomtwi,Ashanti,Bosomtwi,False
+GH0223,Bosome Freho,Ashanti,Bosome Freho,False
+GH0213,Asante Akim Central Municipal,Ashanti,Asante Akim Central Municipal,False
+GH0215,Asante Akim South Municipal,Ashanti,Asante Akim South Municipal,False
+GH0214,Asante Akim North Municipal,Ashanti,Asante Akim North Municipal,False
+GH0241,Sekyere Kumawu,Ashanti,Sekyere Kumawu,False
+GH0240,Sekyere East,Ashanti,Sekyere East,False
+GH0227,Juaben Municipal,Ashanti,Juaben Municipal,False
+GH0225,Ejisu Municipal,Ashanti,Ejisu Municipal,False
+GH0236,Oforikrom Municipal,Ashanti,Oforikrom Municipal,False
+GH0217,Asokwa Municipal,Ashanti,Asokwa Municipal,False
+GH0228,Kumasi Metropolitan,Ashanti,Kumasi Metropolitan Area (KMA),True
+GH0230,Kwadaso Municipal,Ashanti,Kwadaso Municipal,False
+GH0243,Suame Municipal,Ashanti,Suame Municipal,False
+GH0237,Old Tafo Municipal,Ashanti,Old Tafo Municipal,False
+GH0216,Asokore Mampong Municipal,Ashanti,Asokore Mampong Municipal,False
+GH0229,Kwabre East Municipal,Ashanti,Kwabre East,True
+GH0206,Afigya Kwabre South,Ashanti,Afigya Kwabre South,False
+GH0220,Atwima Nwabiagya North,Ashanti,Atwima Nwabiagya North,False
+GH0221,Atwima Nwabiagya South Municipal,Ashanti,Atwima Nwabiagya South Municipal,False
+GH0219,Atwima Mponua,Ashanti,Atwima Mponua,False
+GH0209,Ahafo Ano South West,Ashanti,Ahafo Ano South West,False
+GH0207,Ahafo Ano North Municipal,Ashanti,Ahafo Ano North Municipal,False
+GH0208,Ahafo Ano South East,Ashanti,Ahafo Ano South East,False
+GH0235,Offinso North,Ashanti,Offinso North,False
+GH0234,Offinso Municipal,Ashanti,Offinso Municipal,False
+GH0205,Afigya Kwabre North,Ashanti,Afigya Kwabre North,False
+GH0242,Sekyere South,Ashanti,Sekyere South,False
+GH0231,Mampong Municipal,Ashanti,Mampong Municipal,False
+GH0226,Ejura Sekyedumase Municipal,Ashanti,Ejura Sekyedumase Municipal,False
+GH0239,Sekyere Central,Ashanti,Sekyere Central,False
+GH0238,Sekyere Afram Plains,Ashanti,Sekyere Afram Plains,False
+GH1601,Aowin Municipal,Western North,Aowin Municipal,False
+GH1607,Sefwi Akontombra,Western North,Sefwi Akontombra,False
+GH1609,Suaman,Western North,Suaman,False
+GH1605,Bodi,Western North,Bodi,False
+GH1608,Sefwi Wiawso Municipal,Western North,Sefwi Wiawso Municipal,False
+GH1604,Bibiani Anhwiaso Bekwai Municipal,Western North,Bibiani Anhwiaso Bekwai Municipal,False
+GH1606,Juaboso,Western North,Juaboso,False
+GH1603,Bia West,Western North,Bia West,False
+GH1602,Bia East,Western North,Bia East,False
+GH0102,Asunafo South,Ahafo,Asunafo South,False
+GH0101,Asunafo North Municipal,Ahafo,Asunafo North Municipal,False
+GH0104,Asutifi South,Ahafo,Asutifi South,False
+GH0103,Asutifi North,Ahafo,Asutifi North,False
+GH0105,Tano North Municipal,Ahafo,Tano North Municipal,False
+GH0106,Tano South Municipal,Ahafo,Tano South Municipal,False
+GH0306,Dormaa West,Bono,Dormaa West,False
+GH0305,Dormaa Central Municipal,Bono,Dormaa Central Municipal,False
+GH0304,Dormaa East,Bono,Dormaa East,False
+GH0309,Sunyani Municipal,Bono,Sunyani Municipal,False
+GH0310,Sunyani West Municipal,Bono,Sunyani West Municipal,False
+GH0302,Berekum East Municipal,Bono,Berekum East Municipal,False
+GH0303,Berekum West,Bono,Berekum West,False
+GH0308,Jaman South Municipal,Bono,Jaman South,True
+GH0307,Jaman North,Bono,Jaman North,False
+GH0311,Tain,Bono,Tain,False
+GH0312,Wenchi Municipal,Bono,Wenchi Municipal,False
+GH0301,Banda,Bono,Banda,False
+GH0405,Nkoranza South Municipal,Bono East,Nkoranza South Municipal,False
+GH0410,Techiman Municipal,Bono East,Techiman Municipal,False
+GH0404,Nkoranza North,Bono East,Nkoranza North,False
+GH0411,Techiman North,Bono East,Techiman North,False
+GH0401,Atebubu Amantin Municipal,Bono East,Atebubu Amantin Municipal,False
+GH0409,Sene West,Bono East,Sene West,False
+GH0408,Sene East,Bono East,Sene East,False
+GH0407,Pru West,Bono East,Pru West,False
+GH0406,Pru East,Bono East,Pru East,False
+GH0403,Kintampo South,Bono East,Kintampo South,False
+GH0402,Kintampo North Municipal,Bono East,Kintampo North Municipal,False
+GH1001,Biakoye,Oti,Biakoye,False
+GH1002,Jasikan Municipal,Oti,Jasikan Municipal,False
+GH1003,Kadjebi,Oti,Kadjebi,False
+GH1004,Krachi East Municipal,Oti,Krachi East Municipal,False
+GH1006,Krachi West Municipal,Oti,Krachi West Municipal,False
+GH1005,Krachi Nchumuru,Oti,Krachi Nchumuru,False
+GH1008,Nkwanta South Municipal,Oti,Nkwanta South Municipal,False
+GH1007,Nkwanta North (Kpassa),Oti,Nkwanta North (Kpassa),False
+GH0803,Kpandai,Northern,Kpandai,False
+GH0808,Nanumba South,Northern,Nanumba South,False
+GH0807,Nanumba North Municipal,Northern,Nanumba North Municipal,False
+GH0816,Zabzugu,Northern,Zabzugu,False
+GH0813,Tatale Sanguli,Northern,Tatale Sanguli,False
+GH0809,Saboba,Northern,Saboba,False
+GH0815,Yendi Municipal,Northern,Yendi Municipal,False
+GH0805,Mion,Northern,Mion,False
+GH0806,Nanton,Northern,Nanton,False
+GH0812,Tamale Metropolitan,Northern,Tamale Metropolitan Area (TMA),True
+GH0810,Sagnarigu Municipal,Northern,Sagnarigu Municipal,False
+GH0814,Tolon,Northern,Tolon,False
+GH0804,Kumbungu,Northern,Kumbungu,False
+GH0811,Savelugu Municipal,Northern,Savelugu Municipal,False
+GH0802,Karaga,Northern,Karaga,False
+GH0801,Gushegu Municipal,Northern,Gushegu Municipal,False
+GH1101,Bole,Savannah,Bole,False
+GH1106,Sawla-Tuna-Kalba,Savannah,Sawla Tuna Kalba,True
+GH1105,North Gonja,Savannah,North Gonja,False
+GH1107,West Gonja Municipal,Savannah,West Gonja,True
+GH1102,Central Gonja,Savannah,Central Gonja,False
+GH1103,East Gonja Municipal,Savannah,East Gonja Municipal,False
+GH1104,North East Gonja,Savannah,North East Gonja,False
+GH0904,Mamprugu-Moagduri,North East,Mamprugu Moagduri,True
+GH0905,West Mamprusi Municipal,North East,West Mamprusi Municipal,False
+GH0903,East Mamprusi Municipal,North East,East Mamprusi Municipal,False
+GH0901,Bunkpurugu-Nakpanduri,North East,Bunkpurugu Nakpanduri,True
+GH0906,Yunyoo-Nasuan,North East,Yunyoo Nasuan,True
+GH0902,Chereponi,North East,Chereponi,False
+GH1208,Builsa South,Upper East,Builsa South,False
+GH1207,Builsa North Municipal,Upper East,Builsa North Municipal,False
+GH1210,Kassena-Nankana Municipal,Upper East,Kasena Nankana Municipal,True
+GH1211,Kassena-Nankana West,Upper East,Kasena Nankana West,True
+GH1205,Bolgatanga Municipal,Upper East,Bolgatanga Municipal,False
+GH1214,Talensi,Upper East,Talensi,False
+GH1204,Bolgatanga East,Upper East,Bolgatanga East,False
+GH1206,Bongo,Upper East,Bongo,False
+GH1212,Nabdam,Upper East,Nabdam,False
+GH1202,Bawku West,Upper East,Bawku West,False
+GH1203,Binduri,Upper East,Binduri,False
+GH1201,Bawku Municipal,Upper East,Bawku Municipal,False
+GH1209,Garu,Upper East,Garu,False
+GH1215,Tempane,Upper East,Tempane,False
+GH1213,Pusiga,Upper East,Pusiga,False
+GH1311,Wa West,Upper West,Wa West,False
+GH1309,Wa East,Upper West,Wa East,False
+GH1310,Wa Municipal,Upper West,Wa Municipal,False
+GH1305,Nadowli-Kaleo,Upper West,Nadowli Kaleo,True
+GH1301,Daffiama-Bussie-Issa,Upper West,Daffiama Bussie Issa,True
+GH1307,Sissala East Municipal,Upper West,Sissala East Municipal,False
+GH1308,Sissala West,Upper West,Sissala West,False
+GH1302,Jirapa Municipal,Upper West,Jirapa Municipal,False
+GH1304,Lawra Municipal,Upper West,Lawra Municipal,False
+GH1303,Lambussie-Karni,Upper West,Lambussie Karni,True
+GH1306,Nandom Municipal,Upper West,Nandom,True
+GH0704,Accra Metropolitan,Greater Accra,Accra Metropolitan Area (AMA),True
+GH1099,Guan,Oti,Guan,False

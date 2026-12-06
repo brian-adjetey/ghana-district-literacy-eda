@@ -1,0 +1,10 @@
+pandas
+matplotlib
+seaborn
+geopandas
+gdown
+scipy
+scikit-learn
+jupyter
+numpy
+statsmodels
